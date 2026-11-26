@@ -3,159 +3,225 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--Link para o arquivo CSS-->
+    <meta name="theme-color" content="#171717">
     <link rel="stylesheet" href="style.css">
-    <title>site de compras</title>
+    <title>LOJA DE ALEATORIEDADES</title>
 </head>
 <body>
     <header>
-    <!-- CABEÇALHO DO SITE-->
-     <!--DIV QUE CONTEM O NOME DA LOJA-->
-     <div class="logo">
-        <h1>LOJA DE ALEATORIEDADES</h1>
-     <p>produtos para você</p>
-     </div>
+        <div class="logo">
+            <span class="logo-marcas">LA</span>
+            <div>
+                <h1>LOJA DE ALEATORIEDADES</h1>
+                <p>produtos para você</p>
+            </div>
+        </div>
     </header>
-    <!--Menu de navegação-->
-    <nav>
-        <div class="menu">
-        <a href="#inicio">Início</a>
-        <a href="#produtos">Produtos</a>
-        <a href="#javascript">java</a>
-        <a href="produtos"> produtos</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato">Contato</a>
-    </div>
-    <!--conteúdo principal do site-->
-    <div class="açoes">
-        <button id="botao-tema" class="botao-secundario"
-        type="button">modo escuro</button>
 
-        <p class="carrinho">
-            carrinho: <span id="contador-carrinho">0</span>
-            item(ns)
-            <span id="contador-carrinho">0</span> itens(ns)
-            <span id="total-carrinho">R$ 0,00</span> itens(ns)
-
-        </p>
-    </div>
+    <nav aria-label="Navegação principal">
+        <div class="nav-conteudo">
+            <div class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <div class="acoes">
+                <button id="botao-tema" class="botao-tema" type="button" aria-label="Ativar modo escuro">Modo escuro</button>
+                <p class="carrinho" aria-live="polite">
+                    Carrinho: <strong id="contador-carrinho">0</strong> item(ns)
+                    <span class="total"><span id="total-carrinho">R$ 0,00</span></span>
+                </p>
+            </div>
+        </div>
     </nav>
 
     <main>
-    <!-- seção inicial-->
-     <section id="inicio">
-        <div class="banner">
-            <h2>Bem-vindo à Loja de Aleatoriedades</h2>
-            <p>
-                Confere os melhores produtos!
-            </p>
-        </div>
-    </section>
-    <!--seção de produtos-->
-    <section id="produtos">
+        <section id="inicio">
+            <div class="banner">
+                <div>
+                    <span class="banner-etiqueta">Coleção especial</span>
+                    <h2>Bem-vindo à Loja de Aleatoriedades</h2>
+                    <p>Confere os melhores produtos!</p>
+                </div>
+                <a class="banner-link" href="#produtos">Ver produtos <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
 
-        <h2>Nossos Produtos</h2>
-        <!--div com todos os produtos-->
-        <article class="produto" data-id="1">
-            <img 
-            src="https://i.pinimg.com/1200x/c5/a3/33/c5a3339bd205fc51e2888b490fa79643.jpg"
-            alt="imagem do classico alemão">
-            <h3>Clássico Alemão</h3>
-            <p class="preço">
-                R$ 1414,00
-                <div class="botoes">
-                <button class="botao-comprar" type="button" data-id="1">Comprar</button>
-                <button class="botao-detalhes botao-secundario" type="button" 
-                data-id="1">Detalhes</button>
-            </p>
-        </article>
-
-        <article class="produto" data-id="2">
-                <img
-                src="https://i.pinimg.com/736x/ab/b2/bd/abb2bd9447551b82a317b01522124c01.jpg"
-                alt="martinelli spongebob">
-                <h4>Martinelli Spongebob</h4>
-                <p class="preço">
-                    R$ 1999,00
-                    <div class="botoes">
-                <button class="botao-comprar" type="button" data-id="2">Comprar</button>
-                <button class="botao-detalhes botao-secundario" type="button" 
-                data-id="2">Detalhes</button>
-            </p>
-        </article>
-
-<article class="produto" data-id="3">
-                    <img
-                    src="https://i.pinimg.com/736x/9c/38/24/9c3824b75c3c600e9a249eeda3d0a285.jpg"
-                    alt="evangelion love me?">
-                    <h5>Evangelion Love Me?</h5>
-                    <p class="preço">
-                        R$ 1995,00
-                        <div class="botoes">
-                <button class="botao-comprar" type="button" data-id="3">Comprar</button>
-                <button class="botao-detalhes botao-secundario" type="button" 
-                data-id="3">Detalhes</button>
-            </p>
-        </article>
-
-            </p>
+        <section id="produtos" class="produtos">
+            <div class="titulo-secao">
+                <div>
+                    <span>Selecionados para você</span>
+                    <h2>Nossos Produtos</h2>
+                </div>
             </div>
 
-            <!-- sobre a loja -->
-             <section id="sobre">
-                <div class="sobre">
-                    <h2>Sobre a Loja</h2>
-                    <p>
-                        A Minha Loja é uma loja online que vende Martinelli Spongebob e outros.
-                    </p>
-                </div>
-            </section>
+            <div class="lista-produtos">
+                <article class="produto" data-id="1" data-nome="Clássico Alemão" data-preco="1414">
+                    <div class="imagem-produto">
+                        <img src="https://i.pinimg.com/1200x/c5/a3/33/c5a3339bd205fc51e2888b490fa79643.jpg" alt="Imagem do Clássico Alemão">
+                        <span class="selo">Destaque</span>
+                    </div>
+                    <div class="produto-info">
+                        <h3>Clássico Alemão</h3>
+                        <p class="preco">R$ 1414,00</p>
+                        <div class="botoes">
+                            <button class="botao-comprar" type="button" data-id="1">Comprar</button>
+                            <button class="botao-detalhes botao-secundario" type="button" data-id="1">Detalhes</button>
+                        </div>
+                    </div>
+                </article>
 
-            <!-- seção de contato -->
-            <section id="contato">
-                <div class="contato">
-                    <h2>Contato</h2>
-                    <p>
-                        Entre em contato conosco pelo e-mail: martinellispongebob@hotmail.com
-                    </p>
-                </div>
-            </section>
-            <!-- SEÇÃO DE CONTATO FORMULÁRIO -->
-            <section id="formulario">
-                <div class="formulario">
-                    <h2>Envie uma mensagem</h2>
-                    <form>
-                        <label for="nome">Nome:</label>
+                <article class="produto" data-id="2" data-nome="Martinelli Spongebob" data-preco="1999">
+                    <div class="imagem-produto">
+                        <img src="https://i.pinimg.com/736x/ab/b2/bd/abb2bd9447551b82a317b01522124c01.jpg" alt="Imagem de Martinelli Spongebob">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Martinelli Spongebob</h3>
+                        <p class="preco">R$ 1999,00</p>
+                        <div class="botoes">
+                            <button class="botao-comprar" type="button" data-id="2">Comprar</button>
+                            <button class="botao-detalhes botao-secundario" type="button" data-id="2">Detalhes</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="produto" data-id="3" data-nome="Evangelion Love Me?" data-preco="1995">
+                    <div class="imagem-produto">
+                        <img src="https://i.pinimg.com/736x/9c/38/24/9c3824b75c3c600e9a249eeda3d0a285.jpg" alt="Imagem de Evangelion Love Me?">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Evangelion Love Me?</h3>
+                        <p class="preco">R$ 1995,00</p>
+                        <div class="botoes">
+                            <button class="botao-comprar" type="button" data-id="3">Comprar</button>
+                            <button class="botao-detalhes botao-secundario" type="button" data-id="3">Detalhes</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div>
+                <span>Conheça a loja</span>
+                <h2>Sobre a Loja</h2>
+            </div>
+            <p>A Minha Loja é uma loja online que vende Martinelli Spongebob e outros.</p>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="contato-info">
+                <span>Fale conosco</span>
+                <h2>Contato</h2>
+                <p>Entre em contato conosco pelo e-mail:</p>
+                <a href="mailto:martinellispongebob@hotmail.com">martinellispongebob@hotmail.com</a>
+            </div>
+
+            <div class="formulario">
+                <h3>Envie uma mensagem</h3>
+                <form>
+                    <div class="campo">
+                        <label for="nome">Nome</label>
                         <input type="text" id="nome" name="nome" required>
-
-                        <label for="email">E-mail:</label>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail</label>
                         <input type="email" id="email" name="email" required>
-
-                        <label for="telefone">Telefone:</label>
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
                         <input type="tel" id="telefone" name="telefone" required>
-
-                        <label for="assunto">Assunto:</label>
+                    </div>
+                    <div class="campo">
+                        <label for="assunto">Assunto</label>
                         <select id="assunto" name="assunto" required>
                             <option value="">Selecione um assunto</option>
                             <option value="duvida">Dúvida</option>
                             <option value="sugestao">Sugestão</option>
                             <option value="reclamacao">Reclamação</option>
                         </select>
-
-                        <!-- campo de mensagem-->
-                        <label for="mensagem">Mensagem:</label>
+                    </div>
+                    <div class="campo campo-mensagem">
+                        <label for="mensagem">Mensagem</label>
                         <textarea id="mensagem" name="mensagem" required></textarea>
-                    </form>
-                </div>
-            </section>
-            <!-- rodapé -->
-            <footer>
-                <div class="rodape">
-                    <p>
-                        &copy; 2026 Loja de Aleatoriedades. Todos os direitos reservados.
-                    </p>
-                </div>
-            </footer>
-        </main>
-    </body>
+                    </div>
+                    <button type="submit" class="botao-enviar">Enviar mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-produto" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+        <div class="modal-conteudo">
+            <button class="fechar" type="button" aria-label="Fechar">&times;</button>
+            <img id="modal-imagem" src="" alt="">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-preco"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Loja de Aleatoriedades. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const temaBotao = document.querySelector("#botao-tema");
+        const contador = document.querySelector("#contador-carrinho");
+        const total = document.querySelector("#total-carrinho");
+        const modal = document.querySelector("#modal-produto");
+        let quantidade = 0;
+        let valorTotal = 0;
+
+        temaBotao.addEventListener("click", () => {
+            const escuro = document.body.classList.toggle("modo-escuro");
+            temaBotao.textContent = escuro ? "Modo claro" : "Modo escuro";
+            temaBotao.setAttribute("aria-label", escuro ? "Ativar modo claro" : "Ativar modo escuro");
+        });
+
+        document.querySelectorAll(".botao-comprar").forEach((botao) => {
+            botao.addEventListener("click", () => {
+                const produto = botao.closest(".produto");
+                quantidade += 1;
+                valorTotal += Number(produto.dataset.preco);
+                contador.textContent = quantidade;
+                total.textContent = valorTotal.toLocaleString("pt-BR", {
+                    style: "currency",
+                    currency: "BRL"
+                });
+            });
+        });
+
+        document.querySelectorAll(".botao-detalhes").forEach((botao) => {
+            botao.addEventListener("click", () => {
+                const produto = botao.closest(".produto");
+                document.querySelector("#modal-titulo").textContent = produto.dataset.nome;
+                document.querySelector("#modal-preco").textContent = Number(produto.dataset.preco).toLocaleString("pt-BR", {
+                    style: "currency",
+                    currency: "BRL"
+                });
+                const imagem = produto.querySelector("img");
+                const modalImagem = document.querySelector("#modal-imagem");
+                modalImagem.src = imagem.src;
+                modalImagem.alt = imagem.alt;
+                modal.classList.add("aberto");
+                modal.setAttribute("aria-hidden", "false");
+            });
+        });
+
+        document.querySelector(".fechar").addEventListener("click", fecharModal);
+        modal.addEventListener("click", (evento) => {
+            if (evento.target === modal) fecharModal();
+        });
+
+        function fecharModal() {
+            modal.classList.remove("aberto");
+            modal.setAttribute("aria-hidden", "true");
+        }
+
+        document.querySelector(".formulario form").addEventListener("submit", (evento) => {
+            evento.preventDefault();
+        });
+    </script>
+</body>
 </html>
